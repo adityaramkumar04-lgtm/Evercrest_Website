@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+  <html lang="en">
+  <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>EVERCREST | A Gaming Company</title>
+      <meta name="description" content="EVERCREST is dedicated to making gaming experiences more fun, meaningful, and educational for everyone. Explore our projects and goals.">
+      
+      <!-- Google Fonts -->
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+      
+      <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+  
+      <nav>
+          <a href="index.html" class="nav-brand">
+              <svg width="36" height="36" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                      <linearGradient id="crestGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                          <stop offset="0%" stop-color="#6366f1" />
+                          <stop offset="100%" stop-color="#06b6d4" />
+                      </linearGradient>
+                  </defs>
+                  <path d="M50 5 L90 25 L90 60 C90 78 72 90 50 95 C28 90 10 78 10 60 L10 25 Z" fill="url(#crestGrad)" />
+                  <path d="M50 12 L82 28 L82 58 C82 72 68 82 50 86 C32 82 18 72 18 58 L18 28 Z" fill="#05050f" />
+                  <polygon points="50,28 56,42 70,42 58,51 63,65 50,56 37,65 42,51 30,42 44,42" fill="url(#crestGrad)" />
+              </svg>
+              <div class="logo">EVERCREST</div>
+          </a>
+          <button class="burger" aria-label="Toggle menu">
+              <span></span>
+              <span></span>
+              <span></span>
+          </button>
+          <div class="nav-links">
+              <a href="index.html" class="active" id="nav-home">Home</a>
+              <a href="indigo.html" id="nav-games">Games</a>
+              <a href="gameverse.html" id="nav-gameverse">GameVerse</a>
+              <a href="membership.html" id="nav-membership">Membership</a>
+              <a href="members.html" id="nav-members">Members</a>
+              <a href="news.html" id="nav-news">News</a>
+              <a href="about.html" id="nav-about">About</a>
+              <a href="contact.html" id="nav-contact">Contact</a>
+              <a href="rate.html" id="nav-rate">Rate Us</a>
+          </div>
+      </nav>
+  
+      <main>
+          <section id="home" class="hero">
+              <h1>Making games a better<br><span class="gradient-text">Experience</span></h1>
+              <p>The goal of Evercrest is to make gaming more fun for everyone, while creating software that serves a meaningful purpose in the world.</p>
+              <div style="display: flex; gap: 15px; flex-wrap: wrap; justify-content: center;">
+                  <a href="#work" class="btn btn-primary">Our Goals</a>
+                  <a href="indigo.html" class="btn btn-secondary">Explore Games</a>
+              </div>
+          </section>
+  
+          <section id="work">
+              <div class="section-header">
+                  <h2 class="section-title">Projects We Look Forward To</h2>
+                  <p class="section-subtitle">Bridging entertainment and education, we build software designed to inspire creativity and logical thinking.</p>
+              </div>
+              <div class="grid-3">
+                  <div class="card">
+                      <div class="card-icon">🚀</div>
+                      <h3>Simulations for Ambitious Minds</h3>
+                      <p>We are designing complex, interactive simulations to visualize space exploration, code structures, and physics. Our aim is to make highly advanced tools accessible to everyone.</p>
+                  </div>
+                  <div class="card">
+                      <div class="card-icon">🎮</div>
+                      <h3>Fun Games for Everyone</h3>
+                      <p>We craft engaging, interactive gameplay environments. By bringing high-quality programming to game designs, we make coding concepts and fun play go hand-in-hand.</p>
+                  </div>
+                  <div class="card">
+                      <div class="card-icon">💻</div>
+                      <h3>Teaching Programming</h3>
+                      <p>Creating games means understanding code. We are building systems that guide players to learn syntax, write logic, and even design their own basic backend systems.</p>
+                  </div>
+              </div>
+  
+              <!-- Live Metrics Panel -->
+              <div class="metrics-panel">
+                  <div class="metric-item">
+                      <div class="metric-number">5+</div>
+                      <div class="metric-label">Games Launched</div>
+                  </div>
+                  <div class="metric-item">
+                      <div class="metric-number">10K+</div>
+                      <div class="metric-label">Active Players</div>
+                  </div>
+                  <div class="metric-item">
+                      <div class="metric-number">2500+</div>
+                      <div class="metric-label">Hours Coded</div>
+                  </div>
+              </div>
+          </section>
+      </main>
+  
+      <footer>
+          <p>&copy; 2026 EVERCREST. All rights reserved. Designed with precision.</p>
+          <div class="footer-socials">
+              <a href="#" aria-label="Discord">👾</a>
+              <a href="#" aria-label="GitHub">💻</a>
+              <a href="#" aria-label="Twitter">🐦</a>
+          </div>
+      </footer>
+  
+      <script src="main.js"></script>
+  </body>
+  </html>
+  
