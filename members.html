@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EVERCREST | Members Roster</title>
+    <meta name="description" content="Meet the team behind EVERCREST. Our developers, designers, and managers building the future of educational gaming.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="index.html" class="nav-brand">
+            <svg width="36" height="36" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="crestGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#6366f1" />
+                        <stop offset="100%" stop-color="#06b6d4" />
+                    </linearGradient>
+                </defs>
+                <path d="M50 5 L90 25 L90 60 C90 78 72 90 50 95 C28 90 10 78 10 60 L10 25 Z" fill="url(#crestGrad)" />
+                <path d="M50 12 L82 28 L82 58 C82 72 68 82 50 86 C32 82 18 72 18 58 L18 28 Z" fill="#05050f" />
+                <polygon points="50,28 56,42 70,42 58,51 63,65 50,56 37,65 42,51 30,42 44,42" fill="url(#crestGrad)" />
+            </svg>
+            <div class="logo">EVERCREST</div>
+        </a>
+        <button class="burger" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="nav-links">
+            <a href="index.html" id="nav-home">Home</a>
+            <a href="indigo.html" id="nav-games">Games</a>
+            <a href="gameverse.html" id="nav-gameverse">GameVerse</a>
+            <a href="membership.html" id="nav-membership">Membership</a>
+            <a href="members.html" class="active" id="nav-members">Members</a>
+            <a href="news.html" id="nav-news">News</a>
+            <a href="about.html" id="nav-about">About</a>
+            <a href="contact.html" id="nav-contact">Contact</a>
+            <a href="rate.html" id="nav-rate">Rate Us</a>
+        </div>
+    </nav>
+     
+    <main>
+        <section class="hero" style="min-height: 45vh; height: auto; padding-top: 160px;">
+            <h1>Our <span class="gradient-text">Team</span></h1>
+            <p>Meet the visionary minds building game worlds, learning modules, and front-end architectures at EVERCREST.</p>
+        </section>
+
+        <section id="roster" style="padding-top: 0; margin-bottom: 100px;">
+            <!-- Roster Filters -->
+            <div class="filters-container" style="justify-content: center; margin-bottom: 50px;">
+                <div class="tabs">
+                    <button class="tab-btn active" data-filter="all">All Members</button>
+                    <button class="tab-btn" data-filter="leadership">Leadership</button>
+                    <button class="tab-btn" data-filter="engineering">Engineering</button>
+                    <button class="tab-btn" data-filter="design">Design</button>
+                    <button class="tab-btn" data-filter="marketing">Marketing</button>
+                </div>
+            </div>
+
+            <!-- Team Grid -->
+            <div class="projects grid-3">
+                <!-- Atharv Goel -->
+                <div class="card member-card" data-category="leadership engineering">
+                    <div class="member-avatar">👑</div>
+                    <div class="member-role">Chief Executive Officer</div>
+                    <h3>Atharv Goel</h3>
+                    <p>Enthusiastic 10-year-old developer who loves to program in Python and lead active software creations for EVERCREST.</p>
+                </div>
+
+                <!-- Arsyla Maharindra -->
+                <div class="card member-card" data-category="leadership marketing">
+                    <div class="member-avatar">⚙️</div>
+                    <div class="member-role">Chief Operating Officer</div>
+                    <h3>Arsyla Maharindra</h3>
+                    <p>Coordinates operations, handles strategic marketing assets, and ensures general project workflow efficiency.</p>
+                </div>
+
+                <!-- Aditya Subramania Ramkumar -->
+                <div class="card member-card" data-category="engineering">
+                    <div class="member-avatar">💻</div>
+                    <div class="member-role">Head of Front-End</div>
+                    <h3>Aditya Ramkumar</h3>
+                    <p>11-year-old front-end specialist responsible for styling pages, coding user interactions, and maintaining web standards.</p>
+                </div>
+
+                <!-- Manil Sheth -->
+                <div class="card member-card" data-category="marketing design">
+                    <div class="member-avatar">💡</div>
+                    <div class="member-role">Head of Ideas</div>
+                    <h3>Manil Sheth</h3>
+                    <p>10-year-old creative lead focusing on core game mechanics, marketing ideas, and layout blueprints.</p>
+                </div>
+
+                <!-- Arya Arun -->
+                <div class="card member-card" data-category="design">
+                    <div class="member-avatar">🎨</div>
+                    <div class="member-role">Head of Design</div>
+                    <h3>Arya Arun</h3>
+                    <p>Leads the visual themes, working on characters, backgrounds, animations, and color compositions.</p>
+                </div>
+
+                <!-- Rudved Naik -->
+                <div class="card member-card" data-category="design">
+                    <div class="member-avatar">🛠️</div>
+                    <div class="member-role">Head of Creation</div>
+                    <h3>Rudved Naik</h3>
+                    <p>Visual asset creator working closely with the design unit to develop props and character illustrations.</p>
+                </div>
+
+                <!-- Jason Huang -->
+                <div class="card member-card" data-category="design">
+                    <div class="member-avatar">🃏</div>
+                    <div class="member-role">Lead Card Designer</div>
+                    <h3>Jason Huang</h3>
+                    <p>Creates customized game card layouts and UI designs, ensuring visual style consistency.</p>
+                </div>
+
+                <!-- Venkata Kuppa -->
+                <div class="card member-card" data-category="design">
+                    <div class="member-avatar">📐</div>
+                    <div class="member-role">Card Designer</div>
+                    <h3>Venkata Kuppa</h3>
+                    <p>Designs game card variations and graphics layouts, collaborating closely with the core graphics team.</p>
+                </div>
+
+                <!-- Felix Cera -->
+                <div class="card member-card" data-category="marketing">
+                    <div class="member-avatar">📢</div>
+                    <div class="member-role">Lead Advertiser</div>
+                    <h3>Felix Cera</h3>
+                    <p>Manages advertising campaigns to expand the EVERCREST reach and grow our player base.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Join Team CTA -->
+        <section id="join-cta" style="text-align: center; margin-bottom: 50px;">
+            <h2 class="section-title">Want to Join Us?</h2>
+            <p style="max-width: 600px; margin: 0 auto 30px; opacity: 0.8; font-size: 1.1rem; color: var(--text-muted);">
+                We are always looking for talented programmers, designers, and creators to help us build the future of educational gaming.
+            </p>
+            <button id="btnApplyTeam" class="btn btn-primary">Apply to the Team</button>
+        </section>
+    </main>
+
+    <!-- Join Team Modal -->
+    <div id="applyModal" class="modal-overlay">
+        <div class="modal">
+            <button class="modal-close" aria-label="Close modal">&times;</button>
+            <h2 style="font-family: var(--font-heading); margin-bottom: 25px;">Join the Team</h2>
+            
+            <form id="careerForm">
+                <div class="form-group">
+                    <input type="text" id="appName" required placeholder=" ">
+                    <label for="appName">Full Name</label>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="appEmail" required placeholder=" ">
+                    <label for="appEmail">Email Address</label>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="appRole" required placeholder=" ">
+                    <label for="appRole">Desired Position</label>
+                </div>
+                <div class="form-group">
+                    <textarea id="appDetails" rows="4" required placeholder=" "></textarea>
+                    <label for="appDetails">Briefly describe your experience...</label>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Application</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 EVERCREST. All rights reserved. Designed with precision.</p>
+        <div class="footer-socials">
+            <a href="#" aria-label="Discord">👾</a>
+            <a href="#" aria-label="GitHub">💻</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EVERCREST | About Us</title>
+    <meta name="description" content="Learn more about EVERCREST's mission, values, company timeline, and answers to FAQs.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="index.html" class="nav-brand">
+            <svg width="36" height="36" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="crestGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#6366f1" />
+                        <stop offset="100%" stop-color="#06b6d4" />
+                    </linearGradient>
+                </defs>
+                <path d="M50 5 L90 25 L90 60 C90 78 72 90 50 95 C28 90 10 78 10 60 L10 25 Z" fill="url(#crestGrad)" />
+                <path d="M50 12 L82 28 L82 58 C82 72 68 82 50 86 C32 82 18 72 18 58 L18 28 Z" fill="#05050f" />
+                <polygon points="50,28 56,42 70,42 58,51 63,65 50,56 37,65 42,51 30,42 44,42" fill="url(#crestGrad)" />
+            </svg>
+            <div class="logo">EVERCREST</div>
+        </a>
+        <button class="burger" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="nav-links">
+            <a href="index.html" id="nav-home">Home</a>
+            <a href="indigo.html" id="nav-games">Games</a>
+            <a href="gameverse.html" id="nav-gameverse">GameVerse</a>
+            <a href="membership.html" id="nav-membership">Membership</a>
+            <a href="members.html" id="nav-members">Members</a>
+            <a href="news.html" id="nav-news">News</a>
+            <a href="about.html" class="active" id="nav-about">About</a>
+            <a href="contact.html" id="nav-contact">Contact</a>
+            <a href="rate.html" id="nav-rate">Rate Us</a>
+        </div>
+    </nav>
+     
+    <main>
+        <section class="hero" style="min-height: 45vh; height: auto; padding-top: 160px;">
+            <h1>About <span class="gradient-text">EVERCREST</span></h1>
+            <p>We are a passionate team dedicated to redefining the gaming landscape by combining entertainment with valuable educational programming experiences.</p>
+        </section>
+
+        <!-- Core Values Section -->
+        <section id="values" style="padding-top: 0;">
+            <div class="section-header">
+                <h2 class="section-title">Our Core Values</h2>
+                <p class="section-subtitle">The principles that guide our development pipelines and community choices.</p>
+            </div>
+            <div class="grid-3">
+                <div class="card">
+                    <div class="card-icon">🎓</div>
+                    <h3>Empowerment through Play</h3>
+                    <p>We believe that games are a powerful medium for learning. By integrating educational elements organically, we aim to empower players to learn code and logic while having fun.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🤝</div>
+                    <h3>Community First</h3>
+                    <p>Our players and learners are at the heart of everything we build. We strive to create inclusive, welcoming, and safe spaces for everyone in the gaming world.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">💡</div>
+                    <h3>Innovation in Tools</h3>
+                    <p>We are constantly exploring new ways to gamify learning, providing interactive simulations and building creative platforms for developers to expand their horizons.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Milestone Timeline Section -->
+        <section id="timeline-section" style="background: rgba(255, 255, 255, 0.01); border-top: 1px solid var(--glass-border); border-bottom: 1px solid var(--glass-border);">
+            <div class="section-header">
+                <h2 class="section-title">Our Journey</h2>
+                <p class="section-subtitle">How EVERCREST went from a small student-led concept to an active game dev group.</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <div class="timeline-date">Q1 2025</div>
+                        <h3>The Genesis</h3>
+                        <p>Atharv Goel establishes EVERCREST with a vision to connect python logic building with highly entertaining games.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <div class="timeline-date">Q3 2025</div>
+                        <h3>Core Team Expansion</h3>
+                        <p>Key members join to run Front-end, Card Designs, Operations, and Creative direction, setting up unified repository guidelines.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <div class="timeline-date">Q1 2026</div>
+                        <h3>GameVerse Release</h3>
+                        <p>We officially release the GameVerse launcher, allowing immediate simulation loading and web-based retro play.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQs Accordion Section -->
+        <section id="faqs">
+            <div class="section-header">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Have questions? We have answers. Find key details about our works below.</p>
+            </div>
+
+            <div class="accordion">
+                <div class="accordion-item">
+                    <div class="accordion-header">What is EVERCREST's core goal?</div>
+                    <div class="accordion-content">
+                        <p>Our core goal is to make programming education accessible and engaging. We write fun games that integrate logic building, physics simulations, and computing lessons.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">Can I join the EVERCREST team?</div>
+                    <div class="accordion-content">
+                        <p>Yes! We are always looking for passionate creators, developers, and designers. Head over to our Members page and click "Apply to Join" to submit your application details.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">How do I access the game launcher?</div>
+                    <div class="accordion-content">
+                        <p>You can browse and play all our web-based modules by clicking "GameVerse" in the navigation bar. Some games play directly on the page, while others link to specialized hubs.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about-cta" style="text-align: center; margin-bottom: 50px;">
+            <h2 class="section-title">Ready to Play?</h2>
+            <p style="max-width: 600px; margin: 0 auto 30px; opacity: 0.8; font-size: 1.1rem;">
+                Jump directly into our games, or reach out if you have custom questions.
+            </p>
+            <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+                <a href="gameverse.html" class="btn btn-primary">Open GameVerse</a>
+                <a href="contact.html" class="btn btn-secondary">Get in Touch</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 EVERCREST. All rights reserved. Designed with precision.</p>
+        <div class="footer-socials">
+            <a href="#" aria-label="Discord">👾</a>
+            <a href="#" aria-label="GitHub">💻</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

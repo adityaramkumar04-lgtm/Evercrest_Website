@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EVERCREST | Rate Us</title>
+    <meta name="description" content="Rate your experience with EVERCREST. Provide feedback to help us build better games and simulations.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .hidden {
+            display: none !important;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="index.html" class="nav-brand">
+            <svg width="36" height="36" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="crestGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#6366f1" />
+                        <stop offset="100%" stop-color="#06b6d4" />
+                    </linearGradient>
+                </defs>
+                <path d="M50 5 L90 25 L90 60 C90 78 72 90 50 95 C28 90 10 78 10 60 L10 25 Z" fill="url(#crestGrad)" />
+                <path d="M50 12 L82 28 L82 58 C82 72 68 82 50 86 C32 82 18 72 18 58 L18 28 Z" fill="#05050f" />
+                <polygon points="50,28 56,42 70,42 58,51 63,65 50,56 37,65 42,51 30,42 44,42" fill="url(#crestGrad)" />
+            </svg>
+            <div class="logo">EVERCREST</div>
+        </a>
+        <button class="burger" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="nav-links">
+            <a href="index.html" id="nav-home">Home</a>
+            <a href="indigo.html" id="nav-games">Games</a>
+            <a href="gameverse.html" id="nav-gameverse">GameVerse</a>
+            <a href="membership.html" id="nav-membership">Membership</a>
+            <a href="members.html" id="nav-members">Members</a>
+            <a href="news.html" id="nav-news">News</a>
+            <a href="about.html" id="nav-about">About</a>
+            <a href="contact.html" id="nav-contact">Contact</a>
+            <a href="rate.html" class="active" id="nav-rate">Rate Us</a>
+        </div>
+    </nav>
+     
+    <main>
+        <section class="hero" style="min-height: 40vh; height: auto; padding-top: 160px;">
+            <h1>Rate <span class="gradient-text">EVERCREST</span></h1>
+            <p>Your opinion is extremely important to us. Help us deliver better gaming experiences by letting us know how we are doing.</p>
+        </section>
+
+        <!-- Rating Box Section -->
+        <section id="rating-section" style="padding-top: 0; margin-bottom: 100px;">
+            <div class="rating-box">
+                <h2 style="font-family: var(--font-heading); margin-bottom: 10px;">Select your rating</h2>
+                <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 25px;">Hover and click on the stars below to rate us from 1 to 5 Stars.</p>
+                
+                <div class="stars" id="starContainer">
+                    <span class="star" data-value="1">&#9733;</span>
+                    <span class="star" data-value="2">&#9733;</span>
+                    <span class="star" data-value="3">&#9733;</span>
+                    <span class="star" data-value="4">&#9733;</span>
+                    <span class="star" data-value="5">&#9733;</span>
+                </div>
+                
+                <div class="rating-feedback" id="ratingFeedback"></div>
+                
+                <button class="btn btn-primary hidden" id="submitRating" style="margin: 0 auto; display: block;">Submit Rating</button>
+                <p id="thankYouMsg" class="hidden" style="color: var(--accent-cyan); font-family: var(--font-heading); font-weight: 700; font-size: 1.3rem; text-shadow: 0 0 10px rgba(6,182,212,0.3);">Thank you for rating EVERCREST!</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 EVERCREST. All rights reserved. Designed with precision.</p>
+        <div class="footer-socials">
+            <a href="#" aria-label="Discord">👾</a>
+            <a href="#" aria-label="GitHub">💻</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+        </div>
+    </footer>
+
+    <!-- Star rating scripts -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const stars = document.querySelectorAll('.star');
+            const submitBtn = document.getElementById('submitRating');
+            const feedback = document.getElementById('ratingFeedback');
+            const thankYouMsg = document.getElementById('thankYouMsg');
+            let currentRating = 0;
+
+            const updateStars = (rating, isHover = false) => {
+                stars.forEach(star => {
+                    const val = parseInt(star.getAttribute('data-value'));
+                    if (val <= rating) {
+                        star.classList.add(isHover ? 'hover' : 'active');
+                    } else {
+                        star.classList.remove(isHover ? 'hover' : 'active');
+                    }
+                });
+            };
+
+            stars.forEach(star => {
+                star.addEventListener('mouseover', (e) => {
+                    const hoverValue = parseInt(e.target.getAttribute('data-value'));
+                    updateStars(hoverValue, true);
+                });
+
+                star.addEventListener('mouseout', () => {
+                    stars.forEach(s => s.classList.remove('hover'));
+                });
+
+                star.addEventListener('click', (e) => {
+                    currentRating = parseInt(e.target.getAttribute('data-value'));
+                    updateStars(currentRating);
+                    const messages = [
+                        "Needs Improvement", "Could be Better", "Good", "Very Good", "Excellent!"
+                    ];
+                    feedback.textContent = `You rated us ${currentRating} Star${currentRating > 1 ? 's' : ''} - ${messages[currentRating - 1]}`;
+                    submitBtn.classList.remove('hidden');
+                    thankYouMsg.classList.add('hidden');
+                });
+            });
+
+            submitBtn.addEventListener('click', () => {
+                if (currentRating > 0) {
+                    const messages = ["Needs Improvement", "Could be Better", "Good", "Very Good", "Excellent!"];
+                    
+                    submitBtn.classList.add('hidden');
+                    feedback.textContent = 'Sending feedback to the development team...';
+
+                    // Send email via Formsubmit API
+                    fetch("https://formsubmit.co/ajax/adityaramkumar04@gmail.com", {
+                        method: "POST",
+                        headers: { 
+                            'Content-Type': 'application/json',
+                            'Accept': 'application/json'
+                        },
+                        body: JSON.stringify({
+                            Rating: `${currentRating} out of 5 Stars`,
+                            Feedback: messages[currentRating - 1],
+                            _subject: "New EVERCREST Rating Received!"
+                        })
+                    })
+                    .then(response => response.json())
+                    .then(data => {
+                        feedback.textContent = '';
+                        thankYouMsg.classList.remove('hidden');
+                        
+                        // Reset stars after 3 seconds
+                        setTimeout(() => {
+                            currentRating = 0;
+                            updateStars(0);
+                            thankYouMsg.classList.add('hidden');
+                        }, 3000);
+                    })
+                    .catch(error => {
+                        feedback.textContent = 'Error sending rating.';
+                        submitBtn.classList.remove('hidden');
+                    });
+                }
+            });
+        });
+    </script>
+    <script src="main.js"></script>
+</body>
+</html>

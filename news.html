@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EVERCREST | News & Updates</title>
+    <meta name="description" content="Stay updated with the latest releases, developer deep-dives, and community events from EVERCREST.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="index.html" class="nav-brand">
+            <svg width="36" height="36" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="crestGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#6366f1" />
+                        <stop offset="100%" stop-color="#06b6d4" />
+                    </linearGradient>
+                </defs>
+                <path d="M50 5 L90 25 L90 60 C90 78 72 90 50 95 C28 90 10 78 10 60 L10 25 Z" fill="url(#crestGrad)" />
+                <path d="M50 12 L82 28 L82 58 C82 72 68 82 50 86 C32 82 18 72 18 58 L18 28 Z" fill="#05050f" />
+                <polygon points="50,28 56,42 70,42 58,51 63,65 50,56 37,65 42,51 30,42 44,42" fill="url(#crestGrad)" />
+            </svg>
+            <div class="logo">EVERCREST</div>
+        </a>
+        <button class="burger" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="nav-links">
+            <a href="index.html" id="nav-home">Home</a>
+            <a href="indigo.html" id="nav-games">Games</a>
+            <a href="gameverse.html" id="nav-gameverse">GameVerse</a>
+            <a href="membership.html" id="nav-membership">Membership</a>
+            <a href="members.html" id="nav-members">Members</a>
+            <a href="news.html" class="active" id="nav-news">News</a>
+            <a href="about.html" id="nav-about">About</a>
+            <a href="contact.html" id="nav-contact">Contact</a>
+            <a href="rate.html" id="nav-rate">Rate Us</a>
+        </div>
+    </nav>
+     
+    <main>
+        <section class="hero" style="min-height: 45vh; height: auto; padding-top: 160px;">
+            <h1>News & <span class="gradient-text">Updates</span></h1>
+            <p>Stay up to date with our newest releases, behind-the-scenes content, and community announcements.</p>
+        </section>
+
+        <section id="updates" style="padding-top: 0; margin-bottom: 100px;">
+            <!-- Filters & Search -->
+            <div class="filters-container">
+                <div class="tabs">
+                    <button class="tab-btn active" data-filter="all">All News</button>
+                    <button class="tab-btn" data-filter="devlog">Devlogs</button>
+                    <button class="tab-btn" data-filter="community">Community</button>
+                </div>
+                <div class="search-bar">
+                    <input type="text" placeholder="Search news...">
+                </div>
+            </div>
+
+            <!-- News Cards -->
+            <div class="projects grid-3">
+                <div class="card" data-category="devlog">
+                    <div style="color: var(--accent-cyan); font-size: 0.85rem; font-weight: 700; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 1px;">Update Log</div>
+                    <h3>Indigo V1.2 Release</h3>
+                    <p style="flex-grow: 1; margin-bottom: 20px;">We're thrilled to announce the latest update for Indigo, featuring new levels, performance improvements, and highly requested quality-of-life changes.</p>
+                    <span style="font-size: 0.85rem; opacity: 0.6; display: block; margin-top: 15px;">May 25, 2026</span>
+                </div>
+
+                <div class="card" data-category="devlog">
+                    <div style="color: var(--accent-secondary); font-size: 0.85rem; font-weight: 700; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 1px;">Architecture</div>
+                    <h3>Developer Deep-Dive: Physics</h3>
+                    <p style="flex-grow: 1; margin-bottom: 20px;">Join us on a technical journey as our lead engineers discuss the custom physics engines empowering our latest game simulation structures.</p>
+                    <span style="font-size: 0.85rem; opacity: 0.6; display: block; margin-top: 15px;">May 25, 2026</span>
+                </div>
+
+                <div class="card" data-category="community">
+                    <div style="color: var(--accent-color); font-size: 0.85rem; font-weight: 700; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 1px;">Bootcamp</div>
+                    <h3>Community Coding Bootcamp</h3>
+                    <p style="flex-grow: 1; margin-bottom: 20px;">We are officially launching our free coding bootcamp meant for aspiring developers! Registration is now open, space is limited.</p>
+                    <span style="font-size: 0.85rem; opacity: 0.6; display: block; margin-top: 15px;">May 25, 2026</span>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Interactive Newsletter -->
+        <section id="newsletter" style="background: var(--card-bg); border: 1px solid var(--glass-border); border-radius: 28px; padding: 60px 40px; text-align: center; max-width: 800px; margin: 0 auto 100px;">
+            <h2 class="section-title" style="margin-bottom: 10px;">Never Miss an Update</h2>
+            <p style="max-width: 600px; margin: 0 auto 30px; opacity: 0.8; font-size: 1.1rem; color: var(--text-muted);">
+                Subscribe to our newsletter to receive development logs and promo codes directly in your inbox.
+            </p>
+            
+            <form id="newsletterForm" style="display: flex; gap: 15px; max-width: 500px; margin: 0 auto; flex-wrap: wrap; justify-content: center;">
+                <input type="email" placeholder="Enter your email" required style="flex: 1; min-width: 250px; padding: 14px 20px; border-radius: 30px; background: rgba(8,8,28,0.5); border: 1px solid var(--glass-border); color: #fff; font-family: var(--font-main);">
+                <button type="submit" class="btn btn-primary">Subscribe Now</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Success Modal Overlay -->
+    <div id="newsletterSuccessModal" class="modal-overlay">
+        <div class="modal" style="text-align: center;">
+            <button class="modal-close" aria-label="Close modal">&times;</button>
+            <div style="font-size: 4rem; margin-bottom: 15px;">🎉</div>
+            <h2 style="font-family: var(--font-heading); margin-bottom: 10px;">Subscribed!</h2>
+            <p style="color: var(--text-muted); margin-bottom: 25px; font-size: 0.95rem; line-height: 1.6;">
+                Welcome to the EVERCREST newsletter loop. Use code <strong style="color: var(--accent-cyan);">CRESTGOLD</strong> during checkouts to save 10%!
+            </p>
+            <button class="btn btn-primary modal-close" style="position: static; padding: 10px 25px;">Excellent</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 EVERCREST. All rights reserved. Designed with precision.</p>
+        <div class="footer-socials">
+            <a href="#" aria-label="Discord">👾</a>
+            <a href="#" aria-label="GitHub">💻</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

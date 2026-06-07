@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EVERCREST | Memberships</title>
+    <meta name="description" content="Explore EVERCREST membership plans. Upgrade to Basic, Pro, or Premium for ad-free play and VIP beta access.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="index.html" class="nav-brand">
+            <svg width="36" height="36" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="crestGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#6366f1" />
+                        <stop offset="100%" stop-color="#06b6d4" />
+                    </linearGradient>
+                </defs>
+                <path d="M50 5 L90 25 L90 60 C90 78 72 90 50 95 C28 90 10 78 10 60 L10 25 Z" fill="url(#crestGrad)" />
+                <path d="M50 12 L82 28 L82 58 C82 72 68 82 50 86 C32 82 18 72 18 58 L18 28 Z" fill="#05050f" />
+                <polygon points="50,28 56,42 70,42 58,51 63,65 50,56 37,65 42,51 30,42 44,42" fill="url(#crestGrad)" />
+            </svg>
+            <div class="logo">EVERCREST</div>
+        </a>
+        <button class="burger" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="nav-links">
+            <a href="index.html" id="nav-home">Home</a>
+            <a href="indigo.html" id="nav-games">Games</a>
+            <a href="gameverse.html" id="nav-gameverse">GameVerse</a>
+            <a href="membership.html" class="active" id="nav-membership">Membership</a>
+            <a href="members.html" id="nav-members">Members</a>
+            <a href="news.html" id="nav-news">News</a>
+            <a href="about.html" id="nav-about">About</a>
+            <a href="contact.html" id="nav-contact">Contact</a>
+            <a href="rate.html" id="nav-rate">Rate Us</a>
+        </div>
+    </nav>
+     
+    <main>
+        <section class="hero" style="min-height: 45vh; height: auto; padding-top: 160px;">
+            <h1>Choose Your <span class="gradient-text">Plan</span></h1>
+            <p>Elevate your gameplay, test unreleased simulations, and directly support developer bootcamps.</p>
+        </section>
+
+        <section id="pricing-section" style="padding-top: 0; margin-bottom: 80px; text-align: center;">
+            <!-- Billing Switcher -->
+            <div class="billing-toggle">
+                <span>Monthly Billing</span>
+                <label class="switch">
+                    <input type="checkbox" id="priceToggleInput">
+                    <span class="slider"></span>
+                </label>
+                <span>Yearly Billing</span>
+                <span class="save-tag">Save 20%</span>
+            </div>
+
+            <!-- Tier Cards -->
+            <div class="projects grid-3" style="align-items: stretch;">
+                <!-- Basic -->
+                <div class="card membership-card">
+                    <h3 style="margin-bottom: 5px;">Basic Plan</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 25px;">For casual gaming enthusiasts</p>
+                    <div class="price basic-price">Free</div>
+                    <ul style="flex-grow: 1;">
+                        <li><span style="color: var(--accent-cyan);">✓</span> Access to standard games</li>
+                        <li><span style="color: var(--accent-cyan);">✓</span> Forum comments</li>
+                        <li class="disabled"><span>✗</span> Ad-free experience</li>
+                        <li class="disabled"><span>✗</span> Beta simulator loading</li>
+                    </ul>
+                    <a href="#" class="btn btn-secondary upgrade-trigger" data-plan="Basic" data-price="Free" style="width: 100%; margin-top: 20px;">Get Started</a>
+                </div>
+
+                <!-- Pro (Featured) -->
+                <div class="card membership-card featured">
+                    <div style="background: var(--accent-cyan); color: #000; font-size: 0.75rem; font-weight: 800; border-radius: 20px; padding: 4px 14px; display: inline-block; align-self: center; margin-bottom: 15px; letter-spacing: 1px; text-transform: uppercase;">Most Popular</div>
+                    <h3 style="margin-bottom: 5px;">Pro Gamer</h3>
+                    <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem; margin-bottom: 25px;">Ad-free gaming & discord perks</p>
+                    <div class="price pro-price">$9<span class="price-period">/mo</span></div>
+                    <ul style="flex-grow: 1;">
+                        <li><span style="color: var(--accent-cyan);">✓</span> Access to standard games</li>
+                        <li><span style="color: var(--accent-cyan);">✓</span> Ad-free gameplay</li>
+                        <li><span style="color: var(--accent-cyan);">✓</span> Exclusive Discord roles</li>
+                        <li class="disabled"><span>✗</span> Priority beta support</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary upgrade-trigger" data-plan="Pro" data-price="$9/mo" style="width: 100%; margin-top: 20px;">Upgrade to Pro</a>
+                </div>
+
+                <!-- Premium -->
+                <div class="card membership-card">
+                    <h3 style="margin-bottom: 5px;">Premium Dev</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 25px;">Beta access & specialized builds</p>
+                    <div class="price premium-price">$19<span class="price-period">/mo</span></div>
+                    <ul style="flex-grow: 1;">
+                        <li><span style="color: var(--accent-cyan);">✓</span> Unlimited games & builds</li>
+                        <li><span style="color: var(--accent-cyan);">✓</span> Ad-free gameplay</li>
+                        <li><span style="color: var(--accent-cyan);">✓</span> Early beta simulator loading</li>
+                        <li><span style="color: var(--accent-cyan);">✓</span> Priority VIP support</li>
+                    </ul>
+                    <a href="#" class="btn btn-secondary upgrade-trigger" data-plan="Premium" data-price="$19/mo" style="width: 100%; margin-top: 20px; border-color: var(--accent-color); color: #fff;">Go Premium</a>
+                </div>
+            </div>
+
+            <!-- Comparison Perk Matrix -->
+            <div class="comparison-table-wrapper">
+                <h2 style="font-family: var(--font-heading); margin-bottom: 30px; text-align: left;">Detailed Perk Comparison</h2>
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Feature Perk</th>
+                            <th>Basic</th>
+                            <th>Pro</th>
+                            <th>Premium</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Access to standard web games</td>
+                            <td>Yes</td>
+                            <td>Yes</td>
+                            <td>Yes</td>
+                        </tr>
+                        <tr>
+                            <td>Ad-free visual experience</td>
+                            <td style="color: var(--text-muted);">No</td>
+                            <td style="color: var(--accent-cyan);">Yes</td>
+                            <td style="color: var(--accent-cyan);">Yes</td>
+                        </tr>
+                        <tr>
+                            <td>Exclusive Discord roles & chat</td>
+                            <td style="color: var(--text-muted);">No</td>
+                            <td style="color: var(--accent-cyan);">Yes</td>
+                            <td style="color: var(--accent-cyan);">Yes</td>
+                        </tr>
+                        <tr>
+                            <td>Early access to game releases</td>
+                            <td style="color: var(--text-muted);">No</td>
+                            <td style="color: var(--text-muted);">No</td>
+                            <td style="color: var(--accent-cyan);">Yes</td>
+                        </tr>
+                        <tr>
+                            <td>Custom simulation sandboxes</td>
+                            <td style="color: var(--text-muted);">No</td>
+                            <td style="color: var(--text-muted);">No</td>
+                            <td style="color: var(--accent-cyan);">Yes</td>
+                        </tr>
+                        <tr>
+                            <td>Priority VIP Developer support</td>
+                            <td style="color: var(--text-muted);">No</td>
+                            <td style="color: var(--text-muted);">No</td>
+                            <td style="color: var(--accent-cyan);">Yes</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <!-- Interactive Mock Checkout Modal -->
+    <div id="checkoutModal" class="modal-overlay">
+        <div class="modal">
+            <button class="modal-close" aria-label="Close modal">&times;</button>
+            <h2 style="font-family: var(--font-heading); margin-bottom: 5px;">Mock Checkout</h2>
+            <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 25px;">Upgrading to <strong id="checkoutPlanName" style="color: var(--accent-cyan);">Pro</strong> plan (<span id="checkoutPrice">$9/mo</span>).</p>
+            
+            <form id="mockCheckoutForm">
+                <div class="form-group">
+                    <input type="text" id="cardName" required placeholder=" ">
+                    <label for="cardName">Cardholder Name</label>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="cardNumber" pattern="\d{16}" required placeholder=" " title="16 card numbers">
+                    <label for="cardNumber">Card Number (16 digits)</label>
+                </div>
+                <div style="display: flex; gap: 15px;">
+                    <div class="form-group" style="flex: 1;">
+                        <input type="text" id="cardExpiry" pattern="\d{2}/\d{2}" required placeholder=" " title="MM/YY expiration">
+                        <label for="cardExpiry">Expiry (MM/YY)</label>
+                    </div>
+                    <div class="form-group" style="flex: 1;">
+                        <input type="text" id="cardCvv" pattern="\d{3}" required placeholder=" " title="3 digits CVV number">
+                        <label for="cardCvv">CVV (3 digits)</label>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Authorize Payment</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 EVERCREST. All rights reserved. Designed with precision.</p>
+        <div class="footer-socials">
+            <a href="#" aria-label="Discord">👾</a>
+            <a href="#" aria-label="GitHub">💻</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

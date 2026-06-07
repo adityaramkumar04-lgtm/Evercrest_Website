@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EVERCREST | Contact</title>
+    <meta name="description" content="Get in touch with EVERCREST. Drop us a message or contact our team directly.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="index.html" class="nav-brand">
+            <svg width="36" height="36" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="crestGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#6366f1" />
+                        <stop offset="100%" stop-color="#06b6d4" />
+                    </linearGradient>
+                </defs>
+                <path d="M50 5 L90 25 L90 60 C90 78 72 90 50 95 C28 90 10 78 10 60 L10 25 Z" fill="url(#crestGrad)" />
+                <path d="M50 12 L82 28 L82 58 C82 72 68 82 50 86 C32 82 18 72 18 58 L18 28 Z" fill="#05050f" />
+                <polygon points="50,28 56,42 70,42 58,51 63,65 50,56 37,65 42,51 30,42 44,42" fill="url(#crestGrad)" />
+            </svg>
+            <div class="logo">EVERCREST</div>
+        </a>
+        <button class="burger" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="nav-links">
+            <a href="index.html" id="nav-home">Home</a>
+            <a href="indigo.html" id="nav-games">Games</a>
+            <a href="gameverse.html" id="nav-gameverse">GameVerse</a>
+            <a href="membership.html" id="nav-membership">Membership</a>
+            <a href="members.html" id="nav-members">Members</a>
+            <a href="news.html" id="nav-news">News</a>
+            <a href="about.html" id="nav-about">About</a>
+            <a href="contact.html" class="active" id="nav-contact">Contact</a>
+            <a href="rate.html" id="nav-rate">Rate Us</a>
+        </div>
+    </nav>
+     
+    <main>
+        <section class="hero" style="min-height: 40vh; height: auto; padding-top: 160px;">
+            <h1>Get in <span class="gradient-text">Touch</span></h1>
+            <p>We'd love to hear from you. Write to us, and our team will get back to you shortly.</p>
+        </section>
+
+        <!-- Contact Section Layout -->
+        <section id="contact-details" style="padding-top: 0; margin-bottom: 100px;">
+            <div class="contact-layout">
+                
+                <!-- Contact Form Card -->
+                <div class="card">
+                    <h2 style="font-family: var(--font-heading); margin-bottom: 25px;">Send a Message</h2>
+                    <form id="mainContactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required placeholder=" ">
+                            <label for="name">Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required placeholder=" ">
+                            <label for="email">Email</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
+                            <label for="message">Message</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1rem; margin-top: 10px;">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Contact Info Card -->
+                <div class="contact-info">
+                    <div>
+                        <h2 style="font-family: var(--font-heading); margin-bottom: 25px;">Office Information</h2>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">📍</div>
+                            <div>
+                                <h4 style="font-family: var(--font-heading); font-weight: 600;">Location</h4>
+                                <p style="color: var(--text-muted); font-size: 0.9rem;">Washington, USA</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">✉️</div>
+                            <div>
+                                <h4 style="font-family: var(--font-heading); font-weight: 600;">Email</h4>
+                                <p style="color: var(--text-muted); font-size: 0.9rem;">atgoel24@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">🕒</div>
+                            <div>
+                                <h4 style="font-family: var(--font-heading); font-weight: 600;">Developer Support</h4>
+                                <p style="color: var(--text-muted); font-size: 0.9rem;">Mon - Fri: 9:00 AM - 5:00 PM PST</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide-To-Call Container -->
+                    <div class="dialer-section">
+                        <h3 style="font-family: var(--font-heading); font-size: 1.15rem; margin-bottom: 10px;">Reach us by phone</h3>
+                        <div class="slider-container" id="slideContainer">
+                            <div class="slider-fill" id="slideFill"></div>
+                            <span class="slider-text" id="slideText">Slide to call (425) 829-6721</span>
+                            <div class="slider-thumb" id="slideThumb">📞</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Message Success Modal -->
+    <div id="contactSuccessModal" class="modal-overlay">
+        <div class="modal" style="text-align: center;">
+            <button class="modal-close" aria-label="Close modal">&times;</button>
+            <div style="font-size: 4rem; margin-bottom: 15px;">📨</div>
+            <h2 style="font-family: var(--font-heading); margin-bottom: 10px;">Message Transmitted!</h2>
+            <p style="color: var(--text-muted); margin-bottom: 25px; font-size: 0.95rem; line-height: 1.6;">
+                Thank you for reaching out. The EVERCREST development team will respond to your inquiry shortly.
+            </p>
+            <button class="btn btn-primary modal-close" style="position: static; padding: 10px 25px;">Understood</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 EVERCREST. All rights reserved. Designed with precision.</p>
+        <div class="footer-socials">
+            <a href="#" aria-label="Discord">👾</a>
+            <a href="#" aria-label="GitHub">💻</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+        </div>
+    </footer>
+
+    <!-- Dialer slider script (kept inline for local encapsulation) -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const thumb = document.getElementById('slideThumb');
+            const container = document.getElementById('slideContainer');
+            const fill = document.getElementById('slideFill');
+            const text = document.getElementById('slideText');
+            let isDragging = false;
+            let startX = 0;
+
+            const startDrag = (clientX) => {
+                isDragging = true;
+                startX = clientX - thumb.offsetLeft;
+            };
+
+            const moveDrag = (clientX) => {
+                if (!isDragging) return;
+                let x = clientX - startX;
+                const maxX = container.offsetWidth - thumb.offsetWidth - 16;
+                
+                if (x < 8) x = 8;
+                if (x > maxX) {
+                    x = maxX;
+                    text.innerHTML = "Calling...";
+                    isDragging = false;
+                    setTimeout(() => {
+                        window.location.href = "tel:18003837273";
+                        setTimeout(() => {
+                            thumb.style.left = '8px';
+                            fill.style.width = '0px';
+                            text.innerHTML = "Slide to call (425) 829-6721";
+                        }, 500);
+                    }, 300);
+                }
+
+                thumb.style.left = x + 'px';
+                fill.style.width = (x + 24) + 'px';
+            };
+
+            const endDrag = () => {
+                if (!isDragging) return;
+                isDragging = false;
+                const maxX = container.offsetWidth - thumb.offsetWidth - 16;
+                if (parseInt(thumb.style.left) < maxX) {
+                    thumb.style.transition = 'left 0.3s ease';
+                    fill.style.transition = 'width 0.3s ease';
+                    thumb.style.left = '8px';
+                    fill.style.width = '0px';
+                    setTimeout(() => {
+                        thumb.style.transition = '';
+                        fill.style.transition = '';
+                    }, 300);
+                }
+            };
+
+            thumb.addEventListener('mousedown', (e) => startDrag(e.clientX));
+            document.addEventListener('mousemove', (e) => moveDrag(e.clientX));
+            document.addEventListener('mouseup', endDrag);
+
+            thumb.addEventListener('touchstart', (e) => startDrag(e.touches[0].clientX));
+            document.addEventListener('touchmove', (e) => {
+                if (isDragging) e.preventDefault();
+                moveDrag(e.touches[0].clientX);
+            }, {passive: false});
+            document.addEventListener('touchend', endDrag);
+        });
+    </script>
+    <script src="main.js"></script>
+</body>
+</html>

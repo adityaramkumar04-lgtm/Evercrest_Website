@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EVERCREST | Games Showcase</title>
+    <meta name="description" content="Explore and play EVERCREST games. Check ratings, user reviews, and launch arcade modules.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="index.html" class="nav-brand">
+            <svg width="36" height="36" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="crestGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#6366f1" />
+                        <stop offset="100%" stop-color="#06b6d4" />
+                    </linearGradient>
+                </defs>
+                <path d="M50 5 L90 25 L90 60 C90 78 72 90 50 95 C28 90 10 78 10 60 L10 25 Z" fill="url(#crestGrad)" />
+                <path d="M50 12 L82 28 L82 58 C82 72 68 82 50 86 C32 82 18 72 18 58 L18 28 Z" fill="#05050f" />
+                <polygon points="50,28 56,42 70,42 58,51 63,65 50,56 37,65 42,51 30,42 44,42" fill="url(#crestGrad)" />
+            </svg>
+            <div class="logo">EVERCREST</div>
+        </a>
+        <button class="burger" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="nav-links">
+            <a href="index.html" id="nav-home">Home</a>
+            <a href="indigo.html" class="active" id="nav-games">Games</a>
+            <a href="gameverse.html" id="nav-gameverse">GameVerse</a>
+            <a href="membership.html" id="nav-membership">Membership</a>
+            <a href="members.html" id="nav-members">Members</a>
+            <a href="news.html" id="nav-news">News</a>
+            <a href="about.html" id="nav-about">About</a>
+            <a href="contact.html" id="nav-contact">Contact</a>
+            <a href="rate.html" id="nav-rate">Rate Us</a>
+        </div>
+    </nav>
+     
+    <main>
+        <section class="hero" style="min-height: 45vh; height: auto; padding-top: 160px;">
+            <h1>Our <span class="gradient-text">Games</span></h1>
+            <p>Explore our current collection of fun, competitive, and strategic games designed for players worldwide.</p>
+        </section>
+
+        <section id="games" style="padding-top: 0; margin-bottom: 100px;">
+            <div class="projects grid-3">
+                <!-- Retro Snake (Local Playable Modal) -->
+                <div class="card" style="display: flex; flex-direction: column;">
+                    <div style="position: relative; overflow: hidden; border-radius: 14px; margin-bottom: 20px; height: 200px; background: linear-gradient(135deg, #6366f1, #06b6d4); display: flex; align-items: center; justify-content: center; font-size: 4.5rem;">
+                        🐍
+                    </div>
+                    <h3>Retro Snake</h3>
+                    <div style="color: #fbbf24; margin-bottom: 10px; font-size: 0.95rem;">★★★★★ <span style="color: var(--text-muted); font-size: 0.8rem; margin-left: 5px;">(4.9/5)</span></div>
+                    <p style="margin-bottom: 25px; flex-grow: 1; font-size: 0.95rem;">Experience classic arcade nostalgia. Simple controls, hard difficulty, and glowing aesthetics.</p>
+                    <button class="btn btn-primary play-arcade-btn" style="width: 100%;">Launch Game</button>
+                </div>
+
+                <!-- Chess -->
+                <div class="card" style="display: flex; flex-direction: column;">
+                    <img src="https://cdn.britannica.com/71/7471-050-3795ABDB/chessmen-Position-beginning-game-queen-rook-king.jpg" alt="Chess" style="width: 100%; height: 200px; object-fit: cover; border-radius: 14px; margin-bottom: 20px;">
+                    <h3>Chess Arena</h3>
+                    <div style="color: #fbbf24; margin-bottom: 10px; font-size: 0.95rem;">★★★★☆ <span style="color: var(--text-muted); font-size: 0.8rem; margin-left: 5px;">(4.2/5)</span></div>
+                    <p style="margin-bottom: 25px; flex-grow: 1; font-size: 0.95rem;">Master strategic combinations and spatial tactics in classic chess tournaments.</p>
+                    <a href="https://www.chess.com/" target="_blank" class="btn btn-secondary" style="width: 100%;">Play on Chess.com</a>
+                </div>
+
+                <!-- Cricket -->
+                <div class="card" style="display: flex; flex-direction: column;">
+                    <img src="https://www.usatoday.com/gcdn/authoring/authoring-images/2023/11/17/USAT/71618392007-cricket-promo-001.png" alt="Cricket" style="width: 100%; height: 200px; object-fit: cover; border-radius: 14px; margin-bottom: 20px;">
+                    <h3>Cricket League</h3>
+                    <div style="color: #fbbf24; margin-bottom: 10px; font-size: 0.95rem;">★★★★★ <span style="color: var(--text-muted); font-size: 0.8rem; margin-left: 5px;">(4.7/5)</span></div>
+                    <p style="margin-bottom: 25px; flex-grow: 1; font-size: 0.95rem;">Take to the pitch, smash boundaries, and lead your team to victory in major leagues.</p>
+                    <a href="https://www.espncricinfo.com/" target="_blank" class="btn btn-secondary" style="width: 100%;">Play on Cricinfo</a>
+                </div>
+
+                <!-- NFL 2 -->
+                <div class="card" style="display: flex; flex-direction: column;">
+                    <img src="https://cdn-res.keymedia.com/cms/images/in/jean_639062325312711945.png" alt="American Football" style="width: 100%; height: 200px; object-fit: cover; border-radius: 14px; margin-bottom: 20px;">
+                    <h3>NFL Strategy #2</h3>
+                    <div style="color: #fbbf24; margin-bottom: 10px; font-size: 0.95rem;">★★★★☆ <span style="color: var(--text-muted); font-size: 0.8rem; margin-left: 5px;">(4.1/5)</span></div>
+                    <p style="margin-bottom: 25px; flex-grow: 1; font-size: 0.95rem;">Immerse yourself in action-packed, tactical American football playbook planning.</p>
+                    <a href="https://www.google.com/search?q=nfl" target="_blank" class="btn btn-secondary" style="width: 100%;">Check Playbook</a>
+                </div>
+
+                <!-- Adventure -->
+                <div class="card" style="display: flex; flex-direction: column;">
+                    <img src="https://media.sailwiz.com/a9c7f1d1e1a/tall-ship.jpg" alt="Ship" style="width: 100%; height: 200px; object-fit: cover; border-radius: 14px; margin-bottom: 20px;">
+                    <h3>Ocean Odyssey</h3>
+                    <div style="color: #fbbf24; margin-bottom: 10px; font-size: 0.95rem;">★★★★★ <span style="color: var(--text-muted); font-size: 0.8rem; margin-left: 5px;">(4.8/5)</span></div>
+                    <p style="margin-bottom: 25px; flex-grow: 1; font-size: 0.95rem;">Set sail on an adventure to discover unknown territories and secure hidden treasures.</p>
+                    <a href="https://www.google.com/search?q=adventure" target="_blank" class="btn btn-secondary" style="width: 100%;">Start Adventure</a>
+                </div>
+
+                <!-- Sail away -->
+                <div class="card" style="display: flex; flex-direction: column;">
+                    <img src="https://media.sailwiz.com/a9c7f1d1e1a/tall-ship.jpg" alt="Ship" style="width: 100%; height: 200px; object-fit: cover; border-radius: 14px; margin-bottom: 20px;">
+                    <h3>Sail Away</h3>
+                    <div style="color: #fbbf24; margin-bottom: 10px; font-size: 0.95rem;">★★★★☆ <span style="color: var(--text-muted); font-size: 0.8rem; margin-left: 5px;">(4.4/5)</span></div>
+                    <p style="margin-bottom: 25px; flex-grow: 1; font-size: 0.95rem;">Unwind with a sailing journey, traversing endless oceans under dynamic climates.</p>
+                    <a href="https://www.google.com/search?q=adventure" target="_blank" class="btn btn-secondary" style="width: 100%;">Set Sail</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Playable Game Modal -->
+    <div id="gameModal" class="modal-overlay">
+        <div class="modal">
+            <button class="modal-close" aria-label="Close modal">&times;</button>
+            <h2 style="text-align: center; font-family: var(--font-heading); margin-bottom: 5px;">EVERCREST Arcade</h2>
+            <p style="text-align: center; color: var(--text-muted); font-size: 0.85rem; margin-bottom: 20px;">Use ARROW KEYS to guide the snake. Collect purple blocks!</p>
+            
+            <div class="game-score" style="text-align: center; font-family: var(--font-heading); font-size: 1.4rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 10px;">Score: <span id="gameScoreVal">0</span></div>
+            <canvas id="gameCanvas" width="400" height="400" style="margin: 0 auto; display: block; background: #080816; border: 2px solid var(--glass-border); border-radius: 12px;"></canvas>
+            
+            <div class="game-controls" style="text-align: center; margin-top: 20px;">
+                <button id="btnRestartGame" class="btn btn-primary">Restart Game</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 EVERCREST. All rights reserved. Designed with precision.</p>
+        <div class="footer-socials">
+            <a href="#" aria-label="Discord">👾</a>
+            <a href="#" aria-label="GitHub">💻</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

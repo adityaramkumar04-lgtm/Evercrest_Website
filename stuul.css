@@ -1,0 +1,115 @@
+nav {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+height: 10px;
+width: 1050px;
+padding: 30px 50px;
+border-radius: 60px;
+background-color: rgba(255, 255, 255, 0.107);
+backdrop-filter: blur(5px);
+border: 0.5px solid rgb(255, 255, 255, 0.4);
+}
+.logo {
+    font-family: Arial, sans-serif;
+    font-weight: 700;
+    font-size: 1.5rem;
+    background: linear-gradient(to right, var(--accent-color), var(--accent-secondary));
+    color: white;
+    position: fixed;
+    top: 20px;
+    background-image: linear-gradient(to bottom right, #008cff, #e100ff);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.nav-links {
+    font-family: Arial, sans-serif;
+      position: fixed;
+    top: 25px;
+    left: 50%;
+    transform: translateX(100%);
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: var(--text-color);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: opacity 0.3s;
+    opacity: 0.7;
+}
+
+.nav-links a:hover {
+    opacity: 1;
+}
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    padding: 0 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none; 
+}
+
+.nav-links a:visited {
+    color: white;
+}
+
+.nav-links a:hover {
+    color: whitesmoke; 
+}
+
+footer {
+    font-family: Arial, sans-serif;
+    padding: 100px 20px 40px;
+    text-align: center;
+    opacity: 0.5;
+    font-size: 0.8rem;
+}
+
+.sas {
+    position: relative;
+    isolation: isolate;
+
+    background-color: aqua;
+    color: white;
+    border: none;
+    padding: 1em 2em;
+    border-radius: 1000px;
+    cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sas::after {
+    content: "";
+    position: absolute;
+    inset: -4px;
+
+    background-image: linear-gradient(to bottom right, #008cff, #e100ff);
+    border-radius: inherit;
+
+    z-index: -1;
+    filter: blur(12px);
+}
+
+.sas:hover::after {
+    filter: blur(20px);
+}
+
+.sas:hover {
+    box-shadow: 40px 0 100px #0088ff, -40px 0 100px #ff008c;
+}

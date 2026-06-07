@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EVERCREST | GameVerse Launcher</title>
+    <meta name="description" content="Welcome to the GameVerse Launcher. Discover and play exciting web games directly in your browser.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="index.html" class="nav-brand">
+            <svg width="36" height="36" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="crestGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#6366f1" />
+                        <stop offset="100%" stop-color="#06b6d4" />
+                    </linearGradient>
+                </defs>
+                <path d="M50 5 L90 25 L90 60 C90 78 72 90 50 95 C28 90 10 78 10 60 L10 25 Z" fill="url(#crestGrad)" />
+                <path d="M50 12 L82 28 L82 58 C82 72 68 82 50 86 C32 82 18 72 18 58 L18 28 Z" fill="#05050f" />
+                <polygon points="50,28 56,42 70,42 58,51 63,65 50,56 37,65 42,51 30,42 44,42" fill="url(#crestGrad)" />
+            </svg>
+            <div class="logo">EVERCREST</div>
+        </a>
+        <button class="burger" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="nav-links">
+            <a href="index.html" id="nav-home">Home</a>
+            <a href="indigo.html" id="nav-games">Games</a>
+            <a href="gameverse.html" class="active" id="nav-gameverse">GameVerse</a>
+            <a href="membership.html" id="nav-membership">Membership</a>
+            <a href="members.html" id="nav-members">Members</a>
+            <a href="news.html" id="nav-news">News</a>
+            <a href="about.html" id="nav-about">About</a>
+            <a href="contact.html" id="nav-contact">Contact</a>
+            <a href="rate.html" id="nav-rate">Rate Us</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <section class="hero" style="height: 50vh; min-height: 400px; padding-top: 150px;">
+            <h1>Our <span class="gradient-text">Launcher</span></h1>
+            <p>GameVerse is a custom-built launcher designed to bring gaming experiences to life. Play immediately, track high scores, and explore multiple genres.</p>
+        </section>
+
+        <section id="games-section" style="padding-top: 0; margin-bottom: 100px;">
+            <!-- Filters & Search -->
+            <div class="filters-container">
+                <div class="tabs">
+                    <button class="tab-btn active" data-filter="all">All Genres</button>
+                    <button class="tab-btn" data-filter="arcade">Arcade</button>
+                    <button class="tab-btn" data-filter="strategy">Strategy</button>
+                    <button class="tab-btn" data-filter="sports">Sports</button>
+                </div>
+                <div class="search-bar">
+                    <input type="text" placeholder="Search games...">
+                </div>
+            </div>
+
+            <!-- Game Cards Grid -->
+            <div class="projects grid-3">
+                <!-- Retro Arcade (Local Snake) -->
+                <div class="card" data-category="arcade" style="display: flex; flex-direction: column;">
+                    <div style="position: relative; overflow: hidden; border-radius: 14px; margin-bottom: 20px; height: 180px; background: linear-gradient(135deg, #4f46e5, #06b6d4); display: flex; align-items: center; justify-content: center; font-size: 4rem; box-shadow: inset 0 0 30px rgba(0,0,0,0.5);">
+                        🐍
+                    </div>
+                    <h3>Retro Snake</h3>
+                    <p style="flex-grow: 1; margin-bottom: 20px; font-size: 0.95rem;">Classic arcade challenge. Feed the snake and avoid running into walls or your own tail!</p>
+                    <button class="btn btn-primary play-arcade-btn" style="width: 100%;">Launch Game</button>
+                </div>
+
+                <!-- Chess (External) -->
+                <div class="card" data-category="strategy" style="display: flex; flex-direction: column;">
+                    <img src="https://cdn.britannica.com/71/7471-050-3795ABDB/chessmen-Position-beginning-game-queen-rook-king.jpg" alt="Chess" style="width: 100%; height: 180px; object-fit: cover; border-radius: 14px; margin-bottom: 20px;">
+                    <h3>Chess</h3>
+                    <p style="flex-grow: 1; margin-bottom: 20px; font-size: 0.95rem;">Master strategic positioning and forward planning in classic board layouts.</p>
+                    <a href="https://www.chess.com/" target="_blank" class="btn btn-secondary" style="width: 100%;">Play on Chess.com</a>
+                </div>
+
+                <!-- Alien Invaders (Local Modal) -->
+                <div class="card" data-category="arcade" style="display: flex; flex-direction: column;">
+                    <div style="position: relative; overflow: hidden; border-radius: 14px; margin-bottom: 20px; height: 180px; background: linear-gradient(135deg, #a855f7, #6366f1); display: flex; align-items: center; justify-content: center; font-size: 4rem; box-shadow: inset 0 0 30px rgba(0,0,0,0.5);">
+                        👾
+                    </div>
+                    <h3>Alien Invaders</h3>
+                    <p style="flex-grow: 1; margin-bottom: 20px; font-size: 0.95rem;">Defend the base from incoming cosmic hazards. High-speed retro reflexes required.</p>
+                    <button class="btn btn-primary play-arcade-btn" style="width: 100%;">Launch Game</button>
+                </div>
+
+                <!-- Cricket Star (External) -->
+                <div class="card" data-category="sports" style="display: flex; flex-direction: column;">
+                    <img src="https://www.usatoday.com/gcdn/authoring/authoring-images/2023/11/17/USAT/71618392007-cricket-promo-001.png" alt="Cricket" style="width: 100%; height: 180px; object-fit: cover; border-radius: 14px; margin-bottom: 20px;">
+                    <h3>Cricket</h3>
+                    <p style="flex-grow: 1; margin-bottom: 20px; font-size: 0.95rem;">Bat and bowl your way to victory in full-scale pitch tournaments.</p>
+                    <a href="https://www.espncricinfo.com/" target="_blank" class="btn btn-secondary" style="width: 100%;">Cricinfo Hub</a>
+                </div>
+
+                <!-- NFL Strategy (External) -->
+                <div class="card" data-category="sports" style="display: flex; flex-direction: column;">
+                    <img src="https://cdn-res.keymedia.com/cms/images/in/jean_639062325312711945.png" alt="American Football" style="width: 100%; height: 180px; object-fit: cover; border-radius: 14px; margin-bottom: 20px;">
+                    <h3>NFL Strategy</h3>
+                    <p style="flex-grow: 1; margin-bottom: 20px; font-size: 0.95rem;">Draw plays, coordinate receivers, and execute tactical strategies on the gridiron.</p>
+                    <a href="https://www.google.com/search?q=nfl" target="_blank" class="btn btn-secondary" style="width: 100%;">Google Sports</a>
+                </div>
+
+                <!-- Grid Rush (Local Modal) -->
+                <div class="card" data-category="arcade" style="display: flex; flex-direction: column;">
+                    <div style="position: relative; overflow: hidden; border-radius: 14px; margin-bottom: 20px; height: 180px; background: linear-gradient(135deg, #06b6d4, #10b981); display: flex; align-items: center; justify-content: center; font-size: 4rem; box-shadow: inset 0 0 30px rgba(0,0,0,0.5);">
+                        ⚡
+                    </div>
+                    <h3>Grid Rush</h3>
+                    <p style="flex-grow: 1; margin-bottom: 20px; font-size: 0.95rem;">Test your reaction timing in a neon-themed puzzle reflex matrix.</p>
+                    <button class="btn btn-primary play-arcade-btn" style="width: 100%;">Launch Game</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Playable Game Modal -->
+    <div id="gameModal" class="modal-overlay">
+        <div class="modal">
+            <button class="modal-close" aria-label="Close modal">&times;</button>
+            <h2 style="text-align: center; font-family: var(--font-heading); margin-bottom: 5px;">EVERCREST Arcade</h2>
+            <p style="text-align: center; color: var(--text-muted); font-size: 0.85rem; margin-bottom: 20px;">Use ARROW KEYS to guide the snake. Collect purple blocks!</p>
+            
+            <div class="game-score" style="text-align: center; font-family: var(--font-heading); font-size: 1.4rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 10px;">Score: <span id="gameScoreVal">0</span></div>
+            <canvas id="gameCanvas" width="400" height="400" style="margin: 0 auto; display: block; background: #080816; border: 2px solid var(--glass-border); border-radius: 12px;"></canvas>
+            
+            <div class="game-controls" style="text-align: center; margin-top: 20px;">
+                <button id="btnRestartGame" class="btn btn-primary">Restart Game</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 EVERCREST. All rights reserved. Designed with precision.</p>
+        <div class="footer-socials">
+            <a href="#" aria-label="Discord">👾</a>
+            <a href="#" aria-label="GitHub">💻</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
